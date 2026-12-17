@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEMBERS | RIDING CLUB</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img class="brand-logo" src="images/logo.png" alt=""><span><strong>RIDING CLUB</strong><small>KyotoSakura UNIVERSITY</small></span></a>
+  <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+  <nav class="site-nav"><a href="about.html">ABOUT</a><a href="activities.html">ACTIVITIES</a><a href="news.html">NEWS</a><a href="members.html">MEMBERS</a><a class="nav-contact" href="contact.html">CONTACT</a></nav>
+</header>
+<main>
+  <section class="page-hero"><p class="eyebrow">MEMBERS' PAGE</p><h1>部員向けページ</h1><p>鍵の貸出状況を確認して、貸出・返却を記録できます。</p></section>
+  <section class="section-wrap content-section key-management">
+    <div class="key-intro"><p class="eyebrow">KEY CHECK</p><h2>鍵の貸し借り</h2><p>借りるときは自分の名前を入力してください。返却したら「返却する」を押してください。</p></div>
+    <div id="key-list" class="key-list" aria-live="polite"></div>
+    <button id="reset-keys" type="button">
+  初期状態に戻す
+</button>
+
+<div id="key-list" class="key-list"></div>
+    <div id="key-list" class="key-list"></div>
+    <section class="key-history-section">
+      <div class="key-history-heading"><div><p class="eyebrow">ACTIVITY LOG</p><h2>貸し借りの履歴</h2></div><p>最近の記録</p></div>
+      <div id="key-history" class="key-history" aria-live="polite"></div>
+    </section>
+    <p class="notice key-demo-notice">※これは画面確認用のデモです。記録はこのブラウザ内にのみ保存され、他の部員とは共有されません。実際に複数人で使う場合は、ログイン制限や共有データベースなどの設定が別途必要です。</p>
+  </section>
+</main>
+<footer class="site-footer"><a class="brand brand-footer" href="index.html"><img class="brand-logo" src="images/logo.png" alt=""><span><strong>RIDING CLUB</strong><small>KyotoSakura UNIVERSITY</small></span></a><small>© 2026 RIDING CLUB. Fictional class project.</small></footer>
+</body>
+</html>
